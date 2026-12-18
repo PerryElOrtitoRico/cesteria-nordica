@@ -28,13 +28,6 @@ En `config.js`, cada producto es una línea que empieza con `{` y termina con `}
 - **Precio:** número sin puntos (`12500`). Con `0` dice "Consultar precio".
 - **Categoría:** los botones de filtro se arman solos con las categorías que escribas.
 
-## 4. Dejar el diseño elegido como página principal
-
-Ahora la dirección principal muestra el selector de diseños. Cuando elijas uno (ej. la muestra 1):
-1. Abrí `index.html` → los tres puntitos `…` → **Delete file** → Commit.
-2. Abrí `muestra-1.html` → lápiz ✏️ → arriba, en el nombre del archivo, cambiá `muestra-1.html` por `index.html` → Commit.
-3. Si querés, borrá las otras dos muestras.
-
 ## Si algo se rompe
 
 Si la página queda en blanco, casi siempre falta una comilla o una coma en `config.js`. En GitHub, entrá a `config.js` → **History** y mirá qué cambiaste, o volvé a la versión anterior.
