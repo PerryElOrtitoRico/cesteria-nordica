@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elegí el diseño</title>
+<style>
+* { box-sizing:border-box; margin:0; }
+body { font:16px/1.6 system-ui, sans-serif; background:#f6f1e9; color:#3b3127; padding:48px 4vw; }
+h1 { font-family:Georgia, serif; font-weight:400; font-size:2.4rem; text-align:center; }
+.sub { text-align:center; color:#7a6c5d; margin:8px auto 40px; max-width:36em; }
+.grilla { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:24px; max-width:1100px; margin:auto; }
+a { display:block; background:#fffdf9; border-radius:20px; overflow:hidden; text-decoration:none; color:inherit; transition:transform .2s; }
+a:hover { transform:translateY(-4px); }
+.muestra { height:170px; display:flex; }
+.muestra i { flex:1; }
+.txt { padding:20px 22px; }
+.txt h2 { font-family:Georgia, serif; font-weight:400; font-size:1.4rem; }
+.txt p { color:#7a6c5d; font-size:.95rem; }
+.reco { display:inline-block; background:#3b3127; color:#fff; font-size:.75rem; padding:3px 10px; border-radius:99px; margin-bottom:6px; }
+</style>
+</head>
+<body>
+<h1>Elegí el diseño</h1>
+<p class="sub">Las tres usan los mismos productos y datos (archivo <code>config.js</code>). Cuando elijas una, seguí la guía <code>COMO-EDITAR.md</code> para dejarla como página principal.</p>
+<div class="grilla">
+  <a href="muestra-1.html">
+    <div class="muestra"><i style="background:#f6f1e9"></i><i style="background:#e8dcc8"></i><i style="background:#a8754c"></i><i style="background:#3b3127"></i></div>
+    <div class="txt"><span class="reco">Recomendada</span><h2>1 · Nórdico cálido</h2><p>Crudo, arena y caramelo. Limpia y luminosa: la que más se parece a lo que guarda el público en Pinterest.</p></div>
+  </a>
+  <a href="muestra-2.html">
+    <div class="muestra"><i style="background:#f4e9dc"></i><i style="background:#c0643f"></i><i style="background:#8c9b7e"></i><i style="background:#4a2f24"></i></div>
+    <div class="txt"><h2>2 · Boho natural</h2><p>Terracota, verde salvia, arcos y letra a mano. Más cercana y juvenil, ideal si tu fuerte va a ser Instagram.</p></div>
+  </a>
+  <a href="muestra-3.html">
+    <div class="muestra"><i style="background:#fbfaf7"></i><i style="background:#ece6db"></i><i style="background:#6f6a62"></i><i style="background:#161513"></i></div>
+    <div class="txt"><h2>3 · Minimal editorial</h2><p>Blanco, negro y lino, tipografía grande. Se ve como tienda de diseño y permite cobrar más caro, pero necesita muy buenas fotos.</p></div>
+  </a>
+</div>
+</body>
+</html>
